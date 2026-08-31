@@ -59,6 +59,11 @@ var crayola1990 = [
 	'Antique Brass'
 ];
 
+const slugs = crayola1990.map(color => {
+	return color.toLowerCase().replace(/ /g, '-');
+});
+console.log(slugs);
+
 //Create a loop that will iterate over each item in the array and then use the String methods to modify the value at the current position in the array
 
 /***** HINTS *******
@@ -66,3 +71,8 @@ var crayola1990 = [
  * Take advantage of the methods available on strings http://www.w3schools.com/js/js_string_methods.asp
  * There are multiple ways to do something like this but you might consider using split and join
  */
+
+for (var i = 0; i < crayola1990.length; i++) {
+	crayola1990[i] = crayola1990[i].toLowerCase().split(' ').join('-');
+}
+console.log(crayola1990);
